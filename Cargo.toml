@@ -1,0 +1,16 @@
+[package]
+name = "pfwd"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+description = "On-demand OpenSSH local port forwarding profiles"
+repository = "https://github.com/kriss-u/pfwd"
+
+[dependencies]
+clap = { version = "4.5", default-features = false, features = ["derive", "std", "help", "usage", "error-context"] }
+clap_complete = "4.5"
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+sha2 = "0.10"
+tempfile = "3"
+toml = { version = "0.8", default-features = false, features = ["parse"] }
